@@ -24,3 +24,20 @@ Each of these buttons serves a different purpose and goes as such:
 **Remove**: If there is a name selected in the Player List, it will be removed from the Player List and other areas that also include it.
 **Edit**: If there is a name selected in the Player List, it will be removed from the Player List and other areas that also include it and then place that name back into the input area for names to be added to the Player List. Useful for making fixes for mistyping.
 **Clear**: Clicking this button will remove all names from the Player List and any other areas that the list was suggesting to.
+
+## Create/Recreate Files
+
+Clicking on this button will create a folder on your desktop called 'Bracket' with a popup opening afterwards telling you to select this folder to create the rest of the folder structure and files. If you click this button with a 'Bracket' named folder on the desktop finishing the Folder Select Dialog will overwrite all the files in there. If you do not select a folder using this second dialog the newly created 'Bracket' folder will be empty.
+
+## Scoreboard
+
+Clicking this button will show or hide the Scoreboard part of this program.
+
+## View Bracket
+
+Clicking this button will show or hide the Bracket part of this program.
+
+# Match Groups
+![](https://i.imgur.com/jX5hnEU.png)
+
+This area is a match staging area that allows you to 'report' scores and save them to the files created in the folder structure. It also can send this info to the Scoreboard part of this program to be used there.
