@@ -8,7 +8,17 @@ IF YOU BREAK THIS PROGRAM I WON'T BE SURPRISED, JUST TAKE THIS [COOKIE](https://
 
 [How the program looks like with all parts are shown](https://i.imgur.com/izPpfqk.png)
 
-# Player list and Right Side Buttons
-![Test](https://i.imgur.com/jsK0BHw.png)
-## Test header 2
-### Test header 3
+# Setup Area
+![](https://i.imgur.com/2iZyJ1N.png)
+This area is meant for you to set how many matchup groups are visible as well as where you have set your MAIN BRACKET FOLDER as well as your SCOREBOARD folder. These two folders will be referenced quite often and leaving these blank will usually, but maybe not always, result in a box popping up to tell you to point these out. The two '...' buttons are used to point to where these folders are but you can also type that in if you're familiar with the path.
+
+# Player List and Button Cluster
+![](https://i.imgur.com/jsK0BHw.png)
+This area is meant to be used as a place to keep your current player list as well as perform various actions tied into this program.
+## Player List
+The large box under the 'Player List' is your Player List (who'da thunk it right?) the way you add things to this is by typing in the box above and either clicking 'Add to List' or pressing enter when done with the current name. This name will also be added to the suggestions for many textboxes elsewhere.
+## Remove/Edit/Clear Players
+Each of these buttons serves a different purpose and goes as such:
+**Remove**: If there is a name selected in the Player List, it will be removed from the Player List and other areas that also include it.
+**Edit**: If there is a name selected in the Player List, it will be removed from the Player List and other areas that also include it and then place that name back into the input area for names to be added to the Player List. Useful for making fixes for mistyping.
+**Clear**: Clicking this button will remove all names from the Player List and any other areas that the list was suggesting to.
