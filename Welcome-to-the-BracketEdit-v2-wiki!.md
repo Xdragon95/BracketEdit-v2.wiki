@@ -41,3 +41,22 @@ Clicking this button will show or hide the Bracket part of this program.
 ![](https://i.imgur.com/jX5hnEU.png)
 
 This area is a match staging area that allows you to 'report' scores and save them to the files created in the folder structure. It also can send this info to the Scoreboard part of this program to be used there.
+
+## Bracket Area
+
+This dropdown box contains various parts of a double elimination Top 8 bracket. It can also be written into for other parts of a bracket just in case you also want to stage those matches too.
+
+## Player and Score Boxes
+
+The P1 and P2 boxes are where your players names go, simple right? They also suggest names that have been added to the player list for an easier way to fill them out. The score box is, like the P1 and P2 boxes, where the corresponding players score goes. These can only be digits of two numbers in length if you ever need a reason to do that... These can be adjusted by 1 by clicking on the '+' or '-' buttons.
+
+## Save, Load and Clear Buttons
+
+Another smaller cluster of buttons with the following functions:
+**Save**: Clicking this button will attempt to save files to the MAIN BRACKET FOLDER\Bracket Area folders saving to the 4 files within each folder each being Player 1 Name.txt Player 2 Name.txt Player 1 Score.txt Player 2 Score.txt
+**Load**: Clicking this button will attempt to load files from the MAIN BRACKET FOLDER\Bracket Area folders as with the 'Save' button
+**Clear**: Clicking this button will clear out both player names and reset the scoreboxes back to '0'. THIS WILL NOT CHANGE THE BRACKET AREA, KEEP THIS IN MIND.
+
+## Make Active Match
+
+Clicking on this button will bring up the scoreboard portion of this program, then using the information within this group box fill out the Scoreboards Bracket area, Player Names, and set scores to 0 before attempt to save the files to the SCOREBOARD folder.
