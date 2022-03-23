@@ -1,5 +1,7 @@
 Welcome to this thing I made! This is the documentation covering (hopefully) everything this program is meant to do and the functionality of the various parts of it. If you want to know WHY this was created check this out: https://pastebin.com/zbrw0StM
 
+![](https://i.imgur.com/JKVgVOX.png)
+
 # Test header
 ## Test header 2
 ### Test header 3
