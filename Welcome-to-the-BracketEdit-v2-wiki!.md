@@ -60,3 +60,6 @@ Another smaller cluster of buttons with the following functions:
 ## Make Active Match
 
 Clicking on this button will bring up the scoreboard portion of this program, then using the information within this group box fill out the Scoreboards Bracket area, Player Names, and set scores to 0 before attempt to save the files to the SCOREBOARD folder.
+
+# Scoreboard
+![](https://i.imgur.com/KKvOTAP.png)
