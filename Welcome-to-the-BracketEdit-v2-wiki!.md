@@ -78,4 +78,5 @@ More button clusters, more reasoning for why.
 
 **Switch**: Clicking this button will switch the information of the player boxes. This will also check and uncheck the 'Switched?' checkbox for when saving files is needed.
 **Save All**: Clicking this button saves the information of the textboxes into the corresponding files in you SCOREBOARD folder.
-
+**Finish Match**: Clicking this button will send the scores back to the group which it came from for saving and sends the names to where they would end up in a real top 8 bracket.
+**Autosave Checkbox**: When clicking the 'Finish Match' button while this is checked it will then automatically save the group which the information came from. Ease of use is nice but leaving this unchecked can let you proofread your bracket incase something doesn't look right (aka a misreport).
