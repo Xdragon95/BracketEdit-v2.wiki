@@ -2,6 +2,10 @@ Welcome to this thing I made! This is the documentation covering (hopefully) eve
 
 [**Download this tool here**](https://drive.google.com/drive/folders/1JvRmTKB77SHc7QG66Mk4f_HW3DJGtA4N?usp=sharing) 
 
+# How to use
+
+So the files in that google drive folder need to all be in the same location. It's .net 6.0 and I don't know why but apparently that's how they do things. My suggestion would be to download the files, put them in a folder and then put them somewhere you can actually find it again. Then right click BracketEdit v2.exe and Send to > Desktop to create a shortcut to actually use the program.
+
 IF YOU BREAK THIS PROGRAM I WON'T BE SURPRISED, JUST TAKE THIS [COOKIE](https://assets.stickpng.com/images/580b57fbd9996e24bc43c0fc.png), REPORT IT TO ME [@Xdrag0n95](https://twitter.com/Xdrag0n95) AND CONTINUE WITH YOUR DAY.
 
 [How the program looks like when opened](https://i.imgur.com/JKVgVOX.png)
