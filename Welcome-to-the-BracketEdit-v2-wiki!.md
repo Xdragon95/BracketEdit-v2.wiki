@@ -44,7 +44,7 @@ This area is a match staging area that allows you to 'report' scores and save th
 
 ## Bracket Area
 
-This dropdown box contains various parts of a double elimination Top 8 bracket. It can also be written into for other parts of a bracket just in case you also want to stage those matches too.
+This dropdown box contains various parts of a double elimination Top 8 bracket. It can also be written into for other parts of a bracket just in case you also want to stage those matches too. When selecting an area that is within the folder structure this program will attempt to read the .txt files within that specific folder.
 
 ## Player and Score Boxes
 
@@ -83,3 +83,24 @@ More button clusters, more reasoning for why.
 **Finish Match**: Clicking this button will send the scores back to the group which it came from for saving and sends the names to where they would end up in a real top 8 bracket.
 
 **Autosave Checkbox**: When clicking the 'Finish Match' button while this is checked it will then automatically save the group which the information came from. Ease of use is nice but leaving this unchecked can let you proofread your bracket incase something doesn't look right (aka a misreport).
+
+# Top 8 Bracket Layout
+![](https://i.imgur.com/95ny5JC.png) 
+
+Using all of the files created through this program this area intends to show you how the bracket is going. It can be used tp point out misreports or to show what matches can be staged in the group areas.
+
+## Load Bracket and Auto Load
+
+Clicking on this button will allow this program to read off the files in the MAIN BRACKET FOLDER. Checking the Auto Load box will perform this action automatically every 2 seconds.
+
+# Hidden Items
+
+The pictures shown here have displayed everything that this program uses within itself, however some of these items are hidden from view when actually being used. **The 'Switched?' Checkbox, 'Winner and Loser To' textboxes and the 'Losers' checkboxes ** are all hidden to reduce the window size of the program to actually fit fine on a 1080P monitor. This program is built vertically and leaving in the extra textboxes and sizing appropriately for them would cause the window to spill over the taskbar.
+
+# Suggestions? Version 3? You broke something?
+
+So since the source code is all available here it would be nice to get some ideas on how to improve it. However most discussions I see on coding sites I can't keep up with cause of my baby programmer brain, HOWEVER if you do have ways to potentially improve this program and are also willing to explain in code baby language then please, let me know here [@Xdrag0n95](https://twitter.com/Xdrag0n95). I've learned a lot through making this program but learning more won't hurt.
+
+I do actually have plans for a version 3 of this program, though again, code baby. I want to implement smashggs api into this program for pulling player names but I have no idea how to do that and looking at even basic api stuff was hurting my brain. Once I get over this though and actually learn and code it, there will be v3.
+
+Seriously though if you break something in this or if somethings wrong, [@Xdrag0n95](https://twitter.com/Xdrag0n95).
