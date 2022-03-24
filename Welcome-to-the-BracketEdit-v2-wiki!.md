@@ -66,13 +66,13 @@ Clicking on this button will bring up the scoreboard portion of this program, th
 
 This is one of two additional pieces to this program adding a bit more functionality to using it. This scoreboard portion is used to adjust the files in the SCOREBOARD folder as well as saving results for use in the BRACKET portion of this program.
 
-**Bracket area
+## Bracket area
 The top textbox is meant to say which part of the bracket this match is occurring in. Typing into it will bring up suggested parts of a bracket for this to fill the box in with. It includes extra options like 'Winners Rounds 1&2' and 'Losers Rounds 1&2' in case you also want to use the scoreboard for more than just a top 8.
 
-** Player Boxes
+##  Player Boxes
 These group boxes show the Name and score of the match being played. The top textboxes showing the player name and the large box in the center their current score. The 'Losers?' checkbox is hidden until 'Grand Finals' or 'Reset Finals' is in the bracket area box above the player boxes. Checking these will indicate which player is in losers bracket and when saving will output 'PlayerName[L]'
 
-**Switch, Save All, Finish Match and Autosaving
+## Switch, Save All, Finish Match and Autosaving
 
 More button clusters, more reasoning for why.
 
