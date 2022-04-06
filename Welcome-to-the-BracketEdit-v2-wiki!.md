@@ -13,9 +13,11 @@ IF YOU BREAK THIS PROGRAM I WON'T BE SURPRISED, JUST TAKE THIS [COOKIE](https://
 [How the program looks like with all parts are shown](https://i.imgur.com/izPpfqk.png)
 
 # Setup Area
-![](https://i.imgur.com/2iZyJ1N.png)
+![](https://i.imgur.com/21dGxzc.png)
 
 This area is meant for you to set how many matchup groups are visible as well as where you have set your MAIN BRACKET FOLDER as well as your SCOREBOARD folder. These two folders will be referenced quite often and leaving these blank will usually, but maybe not always, result in a box popping up to tell you to point these out. The two '...' buttons are used to point to where these folders are but you can also type that in if you're familiar with the path.
+
+The bracket size buttons are in this area to setup up how Losers Quarterfinals players are set, because apparently that's different for larger brackets...
 
 # Player List and Button Cluster
 ![](https://i.imgur.com/jsK0BHw.png)
